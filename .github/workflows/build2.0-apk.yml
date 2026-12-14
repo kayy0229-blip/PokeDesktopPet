@@ -1,0 +1,18 @@
+PokeDesktopPet/
+├── .github/
+│   └── workflows/
+│       └── build-apk.yml          # GitHub 雲端自動打包 APK 設定檔
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle/wrapper/gradle-wrapper.properties
+└── app/
+    ├── build.gradle.kts
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── res/
+        │   └── values/strings.xml
+        └── java/com/example/pokepet/
+            ├── PokemonData.kt     # 5隻寶可夢初始→進化資料、台詞與招式
+            ├── PetPrefs.kt        # 儲存陪伴天數、大小、活動範圍、自訂圖片路徑
+            ├── PetOverlayService.kt # 懸浮視窗服務（拖曳、散步、睡覺、點擊互動動畫）
+            └── MainActivity.kt    # 截圖同款深紫色控制面板 UI (Jetpack Compose)
